@@ -1,0 +1,39 @@
+{
+  "name": "aide-memoire-chantier",
+  "version": "0.1.0",
+  "description": "Assistant construction: matériaux, rendez-vous, étapes, appels à passer",
+  "author": "UA46",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "rénovation",
+    "chantier",
+    "matériaux",
+    "rendez-vous",
+    "aide-mémoire"
+  ],
+  "openclaw": {
+    "emoji": "🏗️",
+    "category": "construction",
+    "triggers": [
+      "matériel",
+      "matériaux",
+      "rendez-vous",
+      "rdv",
+      "étape",
+      "appel",
+      "rappel",
+      "chantier",
+      "livraison",
+      "commande",
+      "fournisseur",
+      "to-do",
+      "tâche",
+      "note"
+    ]
+  },
+  "state": {
+    "dir": "state/",
+    "files": ["chantiers.json", "taches.json"]
+  }
+}
